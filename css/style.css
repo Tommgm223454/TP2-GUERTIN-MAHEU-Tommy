@@ -1,0 +1,769 @@
+:root{
+  --ink:   #19171A;   /* noir profond */
+  --charcoal: #1F1E22; /* surface principale */
+  --slate: #2A2A2E;    /* cartes / sections */
+  --mist:  #9CA8AA;    /* texte secondaire */
+  --gold:  #F4AB35;    /* accent principal */
+  --brick: #B34E44;    /* accent secondaire */
+
+  --bg-page: var(--ink);
+  --bg-main: var(--charcoal);
+  --bg-soft: var(--slate);
+
+  --text-main: #F5F5F4;               /* texte clair */
+  --text-muted: rgba(245,245,244,.65);
+  --border-soft: rgba(245,245,244,.08);
+
+  --radius: 8px;
+  --shadow: rgba(0,0,0,.55) 0 14px 40px;
+
+}
+
+:root{
+  /* Light */
+  --bg-page:#ffffff;
+  --bg-main:#f5f5f5;
+  --bg-soft:#eeeeee;
+  --text-main:#1a1a1a;
+  --text-muted:rgba(0,0,0,.65);
+  --border-soft:rgba(0,0,0,.08);
+  --grad-l1: rgba(0,0,0,.08);
+  --grad-l2: rgba(0,0,0,.02);
+  --grad-r1: rgba(0,0,0,.10);
+  --grad-fade: 65%;
+}
+
+html.dark-mode{
+  /* Dark */
+  --bg-page: #19171A;
+  --bg-main: #1F1E22;
+  --bg-soft: #2A2A2E;
+  --text-main: #F5F5F4;
+  --text-muted: rgba(245,245,244,.65);
+  --border-soft: rgba(245,245,244,.08);
+  --grad-l1: rgba(255,255,255,.10);
+  --grad-l2: rgba(255,255,255,.03);
+  --grad-r1: rgba(255,255,255,.12);
+  --grad-fade: 60%;
+}
+
+button#theme-toggle {
+    background: none;
+    border: none;
+}
+
+
+body{
+  background: var(--bg-page);
+  color: var(--text-main);
+  transition: background-color .3s, color .3s;
+  padding: 24px;
+  font-family: "Familjen Grotesk", sans-serif;
+}
+
+
+a:link {
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+a:visited {
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+a:hover {
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+a:active {
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+/* CONTAINER PRINCIPAL */
+.site {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--bg-main);
+  border: 1px solid var(--border-soft);
+  box-shadow: rgba(0, 0, 0, 0.65) 0 30px 80px;
+  overflow: hidden; 
+}
+
+/* HEADER */
+header {
+  background: var(--bg-main);
+  border-bottom: 1px solid var(--border-soft);
+  padding: 16px 24px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  align-content: stretch;
+  align-items: center;
+  justify-content: space-between;
+} 
+
+.logo-acc {
+    display: flex;
+    width: 50px;
+    font-family: "Dela Gothic One", sans-serif;
+    text-transform: uppercase;
+    font-size: 15px;
+    align-items: center;
+}
+
+#logo {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-main);
+  width: 50px;
+  border-radius: 100px; 
+  transition: background-color 0.3s;
+}
+
+#logo:hover {
+  background: var(--bg-soft);
+}
+
+.logo-txt {
+  font-size: 15px;
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+  width: 50px;
+  padding-left: 15px;
+}
+
+img.logo-tr {
+  width: 50px;
+  height: auto;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+
+/* ACCUEIL */
+
+.banniere {
+  background-image: url(../media/img/music-sheet.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: auto;
+  height: 500px;
+  margin-bottom: 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.contenu-banniere {
+  padding: 2rem;
+  max-width: 700px;
+}
+
+.description-slogan {
+  margin-top: 1rem;
+  color: var(--gold);
+  font-size: 20px;
+}
+
+.bouton-service {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: var(--gold);
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.bouton-service:hover {
+  background-color: var(--ink);
+  color: white;
+}
+
+#video {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  margin: 0 auto;
+  padding-bottom: 1rem;
+}
+ 
+.cours{
+  margin: auto;
+  height: 200px;
+}
+
+.exemple-projet {
+  padding: 2rem;
+  margin-top: 0;
+  padding-top: 0;
+  float: right;
+  overflow: hidden;
+  width: 100%;
+}
+ h3{
+  font-size: 15px;;
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+}
+
+h2
+{
+  font-size: 20px;;
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+}
+
+
+.contenu-centre {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+}
+
+
+/* NAV */
+
+.nav-links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links li a {
+  color: var(--text-main);
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 8px 12px;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.nav-links li a:hover {
+  background: var(--bg-soft);
+}
+
+/* SECTION SERVICES */
+section.sec-serv {
+  background: var(--bg-main);
+  padding: 50px 100px;
+  margin: 0 auto;
+}
+
+section.sec-serv h2 {
+  background: var(--bg-main);
+  margin-bottom: 18px;
+  color: var(--text-main);
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+}
+
+.flex-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.service {
+  background: var(--bg-soft);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 14px;
+  max-width: 275px;
+  text-align: center;
+}
+
+.service h3 {
+  color: var(--text-main);
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+}
+
+img.img-serv {
+  max-width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+}
+
+/* LIEN "réservez"*/
+.service a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: var(--gold);
+  color: var(--ink);
+  border: 1px solid rgba(25, 23, 26, 0.15);
+  padding: 9px 14px;
+  border-radius: 8px;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.service a:hover {
+  background: var(--brick);
+  color: var(--text-main);
+  transform: translateY(-1px);
+}
+
+/* SECTION AVIS */
+section.sec-review {
+ background:
+  linear-gradient(180deg, var(--grad-l1), var(--grad-l2)),
+  radial-gradient(circle at top, var(--grad-r1), transparent var(--grad-fade));
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 50px 100px;
+  margin: 0 auto;
+}
+
+section.sec-review h2 {
+  color: var(--text-main);
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+}
+
+/* CAROUSEL */
+.carousel {
+  margin: 0 auto;
+  padding: 20px 0;
+  max-width: 900px;
+  overflow: hidden;
+  display: flex;
+}
+
+.carousel:hover .group {
+  animation-play-state: paused;
+}
+
+.group {
+  display: flex;
+  gap: 20px;
+  padding-right: 10px;
+  will-change: transform;
+  animation: scrolling 22s linear infinite;
+}
+
+@keyframes scrolling {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* CARTES */
+.card {
+  width: 260px;
+  min-height: 220px;
+  border-radius: 14px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-soft);
+  box-shadow: rgba(25, 23, 26, 0.1) 0 8px 24px;
+  padding: 18px;
+}
+
+.group .card:nth-child(1) {
+  border-top: 4px solid var(--gold);
+}
+
+.group .card:nth-child(2) {
+  border-top: 4px solid var(--brick);
+}
+
+.group .card:nth-child(3) {
+  border-top: 4px solid var(--mist);
+}
+
+.flex-card {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+img.card-img {
+  position: static;
+  width: 54px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 2px solid var(--bg-main);
+  box-shadow: rgba(25, 23, 26, 0.12) 0 6px 18px;
+}
+
+
+.p-carrousel {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+  max-height: 110px;
+  overflow: auto;
+  padding-right: 6px;
+}
+
+/* Fiche de service */
+
+.breadcrumb {
+  list-style: none;
+  display: flex;
+  padding: 0;
+}
+
+.breadcrumb li + li::before {
+  content: ">";
+  margin: 0 10px;
+  color: #ccc;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #9CA8AA;
+}
+
+.breadcrumb li[aria-current="page"] {
+  color: #2A2A2E;
+  font-weight: bold;
+}
+
+ul a {
+  
+  text-decoration: none;
+  color: var(--text-main)
+}
+
+
+ .fil-ariane-service {
+  padding: 1rem;
+  margin: auto;
+  
+} 
+
+.sidebar-service {
+  margin: 0 0 0 5rem;
+  
+} 
+
+.sidebar-service li {
+ 
+  margin-left: -40px;
+  padding: 5px;
+}
+
+.sidebar-service h1 {
+  border-bottom: 1px solid var(--gold);
+  font-family: 'Dela Gothic One';
+  text-transform: uppercase;
+}
+
+.flex-service {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+img.img-service1 {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  padding: 3rem;
+  position: relative;
+}
+
+ .services {
+  padding: 1rem;
+  max-width: 400px;
+  position: relative;
+}
+
+ .service-description {
+  max-width: 800px ;
+  margin-left: auto;
+  margin-right: auto;
+} 
+
+/* FOOTER */
+footer {
+  background: var(--bg-main);
+  border-top: 1px solid var(--border-soft);
+  padding: 20px 24px;
+  margin-top: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.credit {
+  color: var(--text-muted);
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* UTILITAIRES */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 0;
+}
+
+.content {
+  padding: 50px 0;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    display: none;
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    background-color: #333;
+    top: 60px;
+    left: 0;
+    z-index: 1;
+  }
+
+  .nav-links.active {
+    display: block;
+  }
+
+  .nav-links li {
+    display: block;
+    margin: 10px 0;
+  }
+}
+
+table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:1px;
+  font-family:system-ui, sans-serif;
+}
+
+/* base */
+th,td{ vertical-align: top; padding:14px 16px; text-align:center;}
+
+/* FORFAIT 1 — mist */
+tr:first-child th:nth-child(2),
+tr:last-child td:nth-child(2){
+  background: rgba(156,168,170,.18);
+  color: var(--mist);
+  font-family: "Familjen Grotesk", sans-serif;
+}
+
+/* FORFAIT 2 — brick */
+tr:first-child th:nth-child(3),
+tr:last-child td:nth-child(3){
+  background: rgba(179,78,68,.22);
+  color: var(--brick);
+  font-family: "Familjen Grotesk", sans-serif;
+}
+
+/* FORFAIT 3 — gold */
+tr:first-child th:nth-child(4),
+tr:last-child td:nth-child(4){
+  background: rgba(244,171,53,.22);
+  color: var(--gold);
+  font-family: "Familjen Grotesk", sans-serif;
+}
+
+
+/* colonne labels (Prix, Inclusion…) */
+th:first-child, td:first-child{
+  color:var(--mist);
+  font-weight:600;
+  text-align:left;
+}
+
+/* =========== CARTES (colonnes forfaits) =========== */
+th:not(:first-child), td:not(:first-child){     /* corps de carte (slate) */
+  color:var(--text-main);
+  text-align:left;
+  border:1px solid var(--border-soft);
+}
+
+/* barre du haut */
+tr:first-child th:not(:first-child){
+  text-align:center;
+}
+
+/* PRIX (ligne 2, colonnes forfaits) */
+tr:nth-child(2) td:not(:first-child){
+  text-align:center;
+  font-size:2rem;
+  font-weight:800;
+  color:var(--text-main);
+  font-family: "Familjen Grotesk", sans-serif;
+}
+table ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+table li{
+  padding:6px 0 6px 26px;
+  position:relative;
+  color:var(--text-muted);
+  font-size:.9rem;
+  line-height:1.4;
+}
+
+/* icône ✓ devant chaque item */
+table li::before{
+  content:"✓";
+  position:absolute;
+  left:0;
+  top:0;
+  color:var(--gold);
+  font-weight:700;
+}
+
+
+/* bouton bas */
+tr:last-child td:not(:first-child){
+  color:var(--ink);
+  text-align:center;
+  font-weight:800;
+  text-transform:uppercase;
+  cursor:pointer;
+  position:relative;
+}
+
+
+/* BLOGUE */
+
+.article-blogue, .article-inverse {
+  padding: 1rem;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px; 
+  align-items: center;
+}
+
+.image-blog {
+  flex: 1;
+}
+
+.contenu-blog {
+  flex: 2;
+}
+
+.image-blog img {
+  width: 100%;
+  height: auto;
+}
+
+.article-inverse {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+#blog {
+  padding: 1rem;
+  font-size: 40px;
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+}
+
+.border-blogtitle {
+  height: 1px;
+  background-color: var(--gold);
+}
+
+.bottom-blog {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+time {
+    font-weight: 500;
+}
+
+.more {
+    color: var(--text-main);
+    text-align: center;
+    font-weight: 800;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    letter-spacing: 0.02em;
+    background: var(--gold);
+    color: var(--ink);
+    border: 1px solid rgba(25, 23, 26, 0.15);
+    padding: 9px 14px;
+    border-radius: 8px;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+
+/* PAGE ACTIVE */
+
+.active {
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 700;
+  border-radius: 5px;
+  padding:5px;
+}
+
+.slogan {
+  display: flex;
+  justify-content: center;
+  font-size:40px;
+  font-family: "Dela Gothic One", sans-serif;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
